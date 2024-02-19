@@ -1,2 +1,3 @@
 ## titles
 * something
+*bold characters
