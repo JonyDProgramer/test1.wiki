@@ -1,7 +1,7 @@
 ## titles
 * something
 ***
-<a name="arriba"></a>
+
 
 *bold characters*
 
